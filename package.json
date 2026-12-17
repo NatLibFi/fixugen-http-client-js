@@ -35,17 +35,17 @@
 		"dev:debug": "cross-env LOG_LEVEL=debug DEBUG=@natlibfi/* NODE_ENV=test npm run watch:test"
 	},
 	"dependencies": {
-		"@natlibfi/fixugen": "^4.0.1",
-		"@natlibfi/fixura": "^5.1.1",
+		"@natlibfi/fixugen": "^4.0.2",
+		"@natlibfi/fixura": "^5.1.2",
 		"debug": "^4.4.3",
-		"nock": "^15.0.6"
+		"nock": "^15.0.7"
 	},
 	"devDependencies": {
-		"@types/node": "^26.6.6",
+		"@types/node": "^26.6.12",
 		"cross-env": "^10.1.0",
-		"eslint": "^10.14.0",
+		"eslint": "^10.17.0",
 		"jiti": "^2.7.0",
 		"typescript": "^6.0.3",
-		"typescript-eslint": "^8.72.2"
+		"typescript-eslint": "^8.76.0"
 	}
 }
